@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -15,6 +16,15 @@ Read-only inspection and audit of the command namespace: `name which`, `name con
 link:https://github.com/FreeCLI/name/issues[Report Bug] |
 link:https://github.com/FreeCLI/name/issues[Request Feature] |
 link:https://docs.freecli.org/tools/name/index.html[Explore the docs]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
