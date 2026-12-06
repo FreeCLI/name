@@ -1,5 +1,10 @@
 = Changelog
 
+== 2026-12-05
+
+* The `command-namespace` dub dependency now clones `FreeCLI/command-namespace`. The pinned commit is unchanged.
+* CI runs macOS on `macos-latest`. The `macos-14` label no longer has a runner.
+
 == 2026-11-15
 
 * The README contents list now sits under the header inside the expander.
