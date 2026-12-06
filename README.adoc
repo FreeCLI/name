@@ -3,23 +3,23 @@ ifndef::env-github[:icons: font]
 :toclevels: 2
 :sectanchors:
 
-image:https://img.shields.io/github/contributors/openshellorg/name.svg?style=for-the-badge[Contributors,link=https://github.com/openshellorg/name/graphs/contributors]
-image:https://img.shields.io/github/stars/openshellorg/name.svg?style=for-the-badge[Stars,link=https://github.com/openshellorg/name/stargazers]
-image:https://img.shields.io/github/issues/openshellorg/name.svg?style=for-the-badge[Issues,link=https://github.com/openshellorg/name/issues]
-image:https://img.shields.io/github/license/openshellorg/name.svg?style=for-the-badge[License,link=https://github.com/openshellorg/name/blob/main/LICENSE]
+image:https://img.shields.io/github/contributors/FreeCLI/name.svg?style=for-the-badge[Contributors,link=https://github.com/FreeCLI/name/graphs/contributors]
+image:https://img.shields.io/github/stars/FreeCLI/name.svg?style=for-the-badge[Stars,link=https://github.com/FreeCLI/name/stargazers]
+image:https://img.shields.io/github/issues/FreeCLI/name.svg?style=for-the-badge[Issues,link=https://github.com/FreeCLI/name/issues]
+image:https://img.shields.io/github/license/FreeCLI/name.svg?style=for-the-badge[License,link=https://github.com/FreeCLI/name/blob/main/LICENSE]
 
 = name
 
 Read-only inspection and audit of the command namespace: `name which`, `name conflicts` (PATH import today).
 
-link:https://github.com/openshellorg/name/issues[Report Bug] |
-link:https://github.com/openshellorg/name/issues[Request Feature] |
-link:https://docs.opensh.org/tools/name/index.html[Explore the docs]
+link:https://github.com/FreeCLI/name/issues[Report Bug] |
+link:https://github.com/FreeCLI/name/issues[Request Feature] |
+link:https://docs.freecli.org/tools/name/index.html[Explore the docs]
 
 == About The Project
 
-Part of the OpenShellOrg command-namespace work: the shell finds commands in a hierarchical, task-shaped namespace instead of searching `PATH`.
-Design seed: link:https://github.com/openshellorg/project-plans/blob/main/seeds/2026-10-26%20-%20namespace-inspection-audit.md[project-plans seed]. Concept page: link:https://docs.opensh.org/open-shell-org/concept-command-namespace.html[Command namespace and context requests].
+Part of the FreeCLI Command Namespace work: the shell finds commands in a hierarchical, task-shaped namespace instead of searching `PATH`.
+Design seed: link:https://github.com/FreeCLI/project-plans/blob/main/seeds/2026-10-26%20-%20namespace-inspection-audit.md[project-plans seed]. Concept page: link:https://docs.freecli.org/freecli/concept-command-namespace.html[Command namespace and context requests].
 
 Status: `which` and `conflicts` over a PATH import (v0).
 
@@ -41,11 +41,11 @@ Why `name`: it reads as a verb or a noun depending on the rest of the command (`
 
 == Related
 
-* https://github.com/openshellorg/command-namespace[command-namespace] - spec, schemas, registry library
-* https://github.com/openshellorg/name[name] - inspection and audit
-* https://github.com/openshellorg/install[install] - resolver front door
-* https://github.com/openshellorg/versions[versions] - version manager
-* https://github.com/openshellorg/isolate[isolate] - isolation levels front door
+* https://github.com/FreeCLI/command-namespace[command-namespace] - spec, schemas, registry library
+* https://github.com/FreeCLI/name[name] - inspection and audit
+* https://github.com/FreeCLI/install[install] - resolver front door
+* https://github.com/FreeCLI/versions[versions] - version manager
+* https://github.com/FreeCLI/isolate[isolate] - isolation levels front door
 
 == License
 
@@ -53,4 +53,4 @@ MIT - see link:LICENSE[].
 
 == Contact
 
-Open Shell Org - openshell@devcentr.org
+FreeCLI - openshell@devcentr.org
