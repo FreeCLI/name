@@ -1,0 +1,18 @@
+= name Changelog
+:navtitle: Changelog
+
+== 2026-12-05
+
+* The `command-namespace` dub dependency now clones `FreeCLI/command-namespace`. The pinned commit is unchanged.
+* CI runs macOS on `macos-latest`. The `macos-14` label no longer has a runner.
+
+== 2026-11-15
+
+* The README contents list now sits under the header inside the expander.
+
+== Unreleased
+
+* Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
+* Renamed from `ns` to `name` (repo, binary, dub package, docs module). `name` reads as a verb or a noun depending on the rest of the command (`name which git`, `name conflicts`), and no existing `name` command was found in WSL, pwsh or cmd, or in Debian, Ubuntu, Arch, Homebrew or PyPI.
+* `name which <name>` and `name conflicts` over a PATH import (`legacy/...`), with `--json`.
+* Initial scaffold: README, MIT license, Antora component `tools` module `name`, encoding guard. Seed: https://github.com/openshellorg/project-plans/blob/main/seeds/2026-10-26%20-%20namespace-inspection-audit.md
